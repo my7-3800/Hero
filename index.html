@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modern periodic table</title>
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+  <style>
+  body{
+    background: ghostwhite;
+    display: block ;
+    position :relative;
+    
+    
+    
+  }
+  
+
+
+  
+  
+    .Name{
+height:14vh;
+width:14vh;
+Text-align :center;
+font-size:35px;
+Background:blue;
+Color:ghostwhite;
+
+
+}
+.sm{
+font-size:15px;
+
+
+
+}
+.sa{
+font-size :17px;
+position :relative;
+font-weight :bold;
+
+
+
+}
+.cn{
+font-size:14px;
+font-weight:bold ;
+
+
+}
+.tr{
+  width :14vh;
+  height :14vh;
+  color:ghostwhite;
+  
+  
+}
+    .hydr{
+            background: seagreen;
+            height:10vh;
+  width:14vh;
+  Text-align :center;
+  font-size:35px;
+  Color:white;
+
+    }
+    
+    .lit{
+      height:14vh;
+width:14vh;
+Text-align :center;
+font-size:35px;
+Background:goldenrod;
+Color:ghostwhite;
+
+
+    }
+  .ber{
+    height:14vh;
+  
+width:14vh;
+Text-align :center;
+font-size:35px;
+Background:darkorange;
+Color:ghostwhite;
+
+}
+
+  .meta{
+    height:14vh;
+width:14vh;
+Text-align :center;
+font-size:35px;
+Background:royalblue;
+Color:ghostwhite;
+
+
+  }
+
+  .nob{
+    height:14vh;
+width:14vh;
+Text-align :center;
+font-size:35px;
+Background:purple;
+Color:ghostwhite;
+
+
+  }
+
+    .hal{
+        height:14vh;
+width:14vh;
+Text-align :center;
+font-size:35px;
+Background:darkblue;
+Color:ghostwhite;
+
+    }
+
+    .non{
+
+      height:14vh;
+width:14vh;
+Text-align :center;
+font-size:35px;
+Background:crimson;
+Color:ghostwhite;
+
+
+    }
+
+    .mtd{
+
+      height:14vh;
+width:14vh;
+Text-align :center;
+font-size:35px;
+Background:darkgray;
+Color:ghostwhite;
+
+
+    }
+
+    .oth{
+
+        height:14vh;
+width:14vh;
+Text-align :center;
+font-size:35px;
+Background:black;
+Color:ghostwhite;
+
+    }
+
+    .lat{
+
+      height:14vh;
+width:14vh;
+Text-align :center;
+font-size:35px;
+Background:orangered;
+Color:ghostwhite;
+
+
+    }
+
+    .act{
+
+      height:14vh;
+width:14vh;
+Text-align :center;
+font-size:35px;
+Background:limegreen;
+Color:ghostwhite;
+
+
+    }
+    .alk{
+      
+      background:goldenrod;
+      width :30px;
+      height :30px;
+      display: flex;
+      bottom:0.5em;
+      position :relative;
+      
+    }
+
+    .alkert{
+      
+      background:darkorange;
+      width :30px;
+      height :30px;
+      display: flex;
+      top:0.1em;
+      position :relative;
+      
+    }
+
+    .trans{
+      
+      background :Royalblue;
+      width :30px;
+      height :30px;
+      display: flex;
+      bottom:0.5em;
+      position :relative;
+      
+    }
+
+    .other{
+      
+      background :black ;
+      width :30px;
+      height :30px;
+      display: flex;
+      top:0.1em;
+      position :relative;
+      color :deepskyblue;
+      
+    }
+
+        .metalloids{
+      
+      background :darkgray;
+      width :30px;
+      height :30px;
+      display: flex;
+      bottom:0.5em;
+      position :relative;
+      color :black ;
+      
+    }
+
+      .non-met{
+      
+      background:crimson ;
+      width :30px;
+      height :30px;
+      display: flex;
+      top:0.1em;
+      position :relative;
+      color :black;
+      
+    }
+
+      .halogen{
+      
+      background :darkblue;
+      width :30px;
+      height :30px;
+      display: flex;
+      bottom:0.5em;
+      position :relative;
+      color:goldenrod;
+      
+    }
+
+      .noble{
+      
+      background:purple;
+      width :30px;
+      height :30px;
+      display: flex;
+      top:0.1em;
+      position :relative;
+      color :goldenrod;
+      
+    }
+      
+     .lanthanides{
+      
+      background:orangered;
+      width :30px;
+      height :30px;
+      display: flex;
+      bottom:0.5em;
+      position :relative;
+      color :black;
+      
+    }
+
+      .actinides{
+      
+      background:limegreen;
+      width :30px;
+      height :30px;
+      display: flex;
+      top:0.1em;
+      position :relative;
+      color :black;
+      
+    }
+
+    .group{
+      
+      color :black ;
+      font-size :25px;
+      
+    
+    }
+
+    .I{
+      color :black ;
+      font-size :40px;
+      
+      
+      
+    }
+    
+    .period{
+      color :black ;
+      font-size: 25px;
+      
+      
+      
+    }
+
+    .per{
+      font-size: 35px;
+      color :black ;
+      
+      
+    }
+
+      .mass{
+        width:95px;
+        height :15px;
+        background :green;
+        
+        
+      }
+      
+        .symbol{
+        width:95px;
+        height :15px;
+        background :yellow ;
+        
+        
+      }
+      
+        .atmZ{
+        width:95px;
+        height :15px;
+        background :royalblue;
+        
+        
+      }
+      
+        .name{
+        width:95px;
+        height :15px;
+        background :skyblue;
+        
+        
+      }
+        .cont {
+    position: relative;
+    background: ghostwhite;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 7px 7px 8px gray,
+      -7px -7px 5px white;
+    width: 400vh;
+    height: 500vh;
+    border-radius: 12px;
+    left: 32px;
+    top: 35px;
+    
+    
+    
+  }
+  
+      
+      
+      
+        .btn {
+    position: relative;
+    background: ghostwhite;
+    display: block;
+    box-shadow: 1px 1px 3px gray,
+      -3px -3px 5px white;
+    width: 150px;
+    height: 50px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    color: limegreen;
+    font-family: bold;
+    font-size: 15px;
+    top: 12px;
+    left : 12px;
+    
+    
+    
+  }
+      
+      
+
+    .btn:active {
+    position: relative;
+    background: ghostwhite;
+    display: flex;
+    box-shadow:inset 1px 1px 3px lightgray,
+                     -1px -2px 7px white;
+    width: 100px;
+    height: 32px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    color :limegreen;
+    font-family: bold ;
+    font-size:15px;
+    cursor: pointer;
+    
+}
+
+  .tab3{
+    width:250vh;
+    height: 85vh;
+    background: whitesmoke;
+    border-collapse: collapse ;
+    
+    
+    
+    
+  }
+  
+.h3{
+  font-size: 45px;
+  color : darkblue;
+  
+  
+}
+
+
+
+
+
+
+
+
+
+    
+  </style>
+  
+  
+  
+</head>
+
+<body>
+
+    <div class="cont" id="hydrogen">
+  
+     <button class="btn" id="hydrogen" onclick="hydrogen();">click to hide</button><hr>
+     
+     <br>
+       <center>
+    <fieldset>
+      
+      <legend><h3 class="h3">Hydrogen</h3></legend>  
+    
+  <table border="1" class="tab3">
+    <tr>
+      <th colspan="2" class="starter"><center>General property</center></th>
+        
+    </tr>
+    <tr>
+      <th>Appearance</th>
+      <td>colorless gass</td>
+    
+      
+    </tr>
+     <tr>
+   <th>Standard atomic weight (Ar)</th>
+   <td>[1.00784, 1.00811] conventional: 1.008</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Atomic number (Z)</th>
+   <td>1</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Group, period</th>
+   <td>group 1, period 1</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Block</th>
+   <td>s-block</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Element category</th>
+   <td>diatomic non_metal</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Electron configuration</th>
+   <td>1s</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Electrons per shell</th>
+   <td>1</td>
+   
+   
+ </tr>
+    
+    
+    
+    
+  </table>
+  <hr>
+  <table border="1" class="tab3">
+    <tr>
+      <th colspan="2" class="starter"><center>Physical property</center></th>
+        
+    </tr>
+    <tr>
+      <th>Color</th>
+      <td>colorless</td>
+    
+      
+    </tr>
+     <tr>
+   <th>Phase (at STP)</th>
+   <td>gas</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Melting point</th>
+   <td>13.99K(-259.16⁰C, -434.49°F)</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Boiling point</th>
+   <td>20.271K(-252.879°C, -423.182°F)</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Density (at STP)</th>
+   <td>0.08988g/l</td>
+   
+   
+ </tr>
+  <tr>
+   <th>When liquid at m.p.</th>
+   <td>0.079/cm <sup><small>3</small></sup>(solid 0.00763g/cm <sup><small>3</small></sup>)</td>
+   
+   
+ </tr>
+  <tr>
+   <th>When liquid at b.p.</th>
+   <td>0.07099g/cm <sup><small>3</small></sup></td>
+   
+   
+   </tr>
+  <tr>
+   <th>Triple point</th>
+   <td>13.8033K, 7.041 Kpa</td>
+   
+   
+ </tr>
+    <tr>
+  <th>Critical point</th>
+  <td>32.938K, 1.2858 MPa</td>
+  
+  
+</tr>
+<tr>
+  <th>Heat of fusion</th>
+  <td>(H <sub><small>2</small></sub>) 0.117 Kj/mol</td>
+  
+  
+</tr>
+<tr>
+  <th>Heat of vaporization</th>
+  <td>(H <sub><small>2</small></sub>) 0.904 Kj/mol</td>
+  
+  
+</tr>
+<tr>
+  <th>Molar heat capacity</th>
+  <td>(H <sub><small>2</small></sub>) 28.836 J/(mol.K)</td>
+  
+  
+</tr>
+    
+    
+    
+  </table>
+  
+  
+  
+    
+  </fieldset>
+  </center>
+  
+     
+     
+     
+     
+     
+     
+     
+    </div><br><br>
+    <br><hr><br>
+    
+        <div class="cont" id="helium">
+  
+     <button class="btn" id="helium" onclick="helium();">click to hide</button><hr>
+     
+     <br>
+       <center>
+    <fieldset>
+      
+      <legend><h3 class="h3">Hydrogen</h3></legend>  
+    
+  <table border="1" class="tab3">
+    <tr>
+      <th colspan="2" class="starter"><center>General property</center></th>
+        
+    </tr>
+    <tr>
+      <th>Appearance</th>
+      <td>colorless gass</td>
+    
+      
+    </tr>
+     <tr>
+   <th>Standard atomic weight (Ar)</th>
+   <td>[1.00784, 1.00811] conventional: 1.008</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Atomic number (Z)</th>
+   <td>1</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Group, period</th>
+   <td>group 1, period 1</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Block</th>
+   <td>s-block</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Element category</th>
+   <td>diatomic non_metal</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Electron configuration</th>
+   <td>1s</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Electrons per shell</th>
+   <td>1</td>
+   
+   
+ </tr>
+    
+    
+    
+    
+  </table>
+  <hr>
+  <table border="1" class="tab3">
+    <tr>
+      <th colspan="2" class="starter"><center>Physical property</center></th>
+        
+    </tr>
+    <tr>
+      <th>Color</th>
+      <td>colorless</td>
+    
+      
+    </tr>
+     <tr>
+   <th>Phase (at STP)</th>
+   <td>gas</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Melting point</th>
+   <td>13.99K(-259.16⁰C, -434.49°F)</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Boiling point</th>
+   <td>20.271K(-252.879°C, -423.182°F)</td>
+   
+   
+ </tr>
+  <tr>
+   <th>Density (at STP)</th>
+   <td>0.08988g/l</td>
+   
+   
+ </tr>
+  <tr>
+   <th>When liquid at m.p.</th>
+   <td>0.079/cm <sup><small>3</small></sup>(solid 0.00763g/cm <sup><small>3</small></sup>)</td>
+   
+   
+ </tr>
+  <tr>
+   <th>When liquid at b.p.</th>
+   <td>0.07099g/cm <sup><small>3</small></sup></td>
+   
+   
+   </tr>
+  <tr>
+   <th>Triple point</th>
+   <td>13.8033K, 7.041 Kpa</td>
+   
+   
+ </tr>
+    <tr>
+  <th>Critical point</th>
+  <td>32.938K, 1.2858 MPa</td>
+  
+  
+</tr>
+<tr>
+  <th>Heat of fusion</th>
+  <td>(H <sub><small>2</small></sub>) 0.117 Kj/mol</td>
+  
+  
+</tr>
+<tr>
+  <th>Heat of vaporization</th>
+  <td>(H <sub><small>2</small></sub>) 0.904 Kj/mol</td>
+  
+  
+</tr>
+<tr>
+  <th>Molar heat capacity</th>
+  <td>(H <sub><small>2</small></sub>) 28.836 J/(mol.K)</td>
+  
+  
+</tr>
+    
+    
+    
+  </table>
+  
+  
+  
+    
+  </fieldset>
+  </center>
+  
+     
+     
+     
+     
+     
+     
+     
+    </div><br><br><br><hr><br>
+    
+    
+    
+    <table border="0" bgcolor="ghostwhite">
+    <tr>
+      
+   <th class="tr">Mohammed</th>
+   <th class="tr">M</th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>  
+   <th class="tr">M</th>  
+   <th class="tr"></th>
+      
+      
+      
+      
+      
+      
+    </tr>
+    
+
+
+
+
+    
+    <tr>
+   <th class="tr"><div class="period">Period-⬇</div></th>
+   <th class="tr"><div class="group">Group➜</div><div class="I">IA</div></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th" colspan="2"><div class="alk">Alkali_metal</div><div class="alkert">Alkaline_earth_metal</div></th>
+   
+   <th class="th" colspan="2"><div class="metalloids">Metalloids</div><div class="non-met">Non_metal</div></th>
+   
+   <th class="th" colspan="2"><div class="lanthanides">Lanthanides</div><div class="actinides">Actinides</div></th>
+   
+   <th class ="non" ><sub><small class ="sm">7</small></sub>N<sup><small class ="sa"><sup><sup>14.01</sup></sup></small></sup><center class ="cn">nitrogen</center></th>
+   
+   <th class="th" colspan="2"><div class="mass">Mass number</div><div class="symbol">Symbol</div><div class="atmZ">Atomic number</div><div class="name">Name</div></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>  
+    <th class="tr"><div class="per">VIIA</div></th>
+   <th class="tr"></th>
+      
+      
+      
+    </tr>
+    
+    
+    <tr>
+      <th class="tr"><div class="per">1</div></th>
+         <th class ="hydr" onclick="hydrogen();"><sub><small class ="sm">1</small></sub>H<sup><small class ="sa"><sup><sup>1.0079</sup></sup></small></sup><center class ="cn">hydrogen</center></th>
+   <th class="tr"><div class="per">IIA</div></th>
+   <th class ="th"></th>
+   <th class ="th"></th>
+   <th class="th" colspan="2"><div class="trans">Transition_metal</div><div class="other">other_metal</div></th>
+   
+   <th class="th" colspan="2"><div class="halogen">Halogen</div><div class="noble">Noblegas</div></th>
+   
+   <th class ="th"></th>
+   <th class ="th"></th>
+   <th class ="th"></th>
+   <th class ="th"></th>
+   <th class="tr"><div class="per">IIIA</div></th>
+   <th class="tr"><div class="per">IVA</div></th>
+   <th class="tr"><div class="per">VA</div></th>
+   <th class="tr"><div class="per">VIA</div></th>
+   <th class="tr"><div class="per">VIIA</div></th>
+     <th class ="nob" onclick="helium();"><sub><small class ="sm">2</small></sub>He<sup><small class ="sa"><sup><sup>4.003</sup></sup></small></sup><center class ="cn">helium</center></th>
+   <th class="tr"></th>
+      
+      
+    </tr>
+    <tr>
+      <th class="tr"><div class="per">2</div></th>
+      <th class ="lit" ><sub><small class ="sm">3</small></sub>Li<sup><small class ="sa"><sup><sup>6.941</sup></sup></small></sup><center class ="cn">lithium</center></th>
+      <th class ="ber" ><sub><small class ="sm">4</small></sub>Be<sup><small class ="sa"><sup><sup>9.01</sup></sup></small></sup><center class ="cn">beryllium</center></th>
+  
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class="th"></th>
+   <th class ="mtd" ><sub><small class ="sm">5</small></sub>B<sup><small class ="sa"><sup><sup>10.81</sup></sup></small></sup><center class ="cn">boron</center></th>
+   <th class ="non" ><sub><small class ="sm">6</small></sub>C<sup><small class ="sa"><sup><sup>12.01</sup></sup></small></sup><center class ="cn">carbon</center></th>
+   <th class ="non" ><sub><small class ="sm">7</small></sub>N<sup><small class ="sa"><sup><sup>14.01</sup></sup></small></sup><center class ="cn">nitrogen</center></th>
+   <th class ="non" ><sub><small class ="sm">8</small></sub>O<sup><small class ="sa"><sup><sup>15.999</sup></sup></small></sup><center class ="cn">oxygen</center></th>
+   <th class ="hal" ><sub><small class ="sm">9</small></sub>F<sup><small class ="sa"><sup><sup>18.998</sup></sup></small></sup><center class ="cn">fluorine</center></th>
+   <th class ="nob" ><sub><small class ="sm">10</small></sub>Ne<sup><small class ="sa"><sup><sup>20.18</sup></sup></small></sup><center class ="cn">neon</center></th>
+      <th class="tr">Mohammed</th>
+      
+    </tr>
+    
+    <tr>
+      <th class="tr"><div class="per">3</div></th>
+         <th class ="lit" ><sub><small class ="sm">11</small></sub>Na<sup><small class ="sa"><sup><sup>22.990</sup></sup></small></sup><center class ="cn">sodium</center></th>
+      <th class ="ber" ><sub><small class ="sm">12</small></sub>Mg<sup><small class ="sa"><sup><sup>24.31</sup></sup></small></sup><center class ="cn">magnesium</center></th>
+   <th class="tr"><div class="per">IIIB</div></th>
+ <th class="tr"><div class="per">IVB</div></th>
+ <th class="tr"><div class="per">VB</div></th>
+ <th class="tr"><div class="per">VIB</div></th>
+ <th class="tr"><div class="per">VIIB</div></th>
+ <th class="tr"><div class="per">VIIB</div></th>
+ <th class="tr"><div class="per">VIIB</div></th>
+ <th class="tr"><div class="per">VIIB</div></th>
+ <th class="tr"><div class="per">IB</div></th>
+ <th class="tr"><div class="per">IIB</div></th>
+ 
+   <th class="oth" ><sub><small class ="sm">13</small></sub>Al<sup><small class ="sa"><sup><sup>26.98</sup></sup></small></sup><center class ="cn">aluminum</center></th>
+   <th class ="mtd" ><sub><small class ="sm">14</small></sub>Si<sup><small class ="sa"><sup><sup>28.09</sup></sup></small></sup><center class ="cn">silicon</center></th>
+   <th class ="non" ><sub><small class ="sm">15</small></sub>P<sup><small class ="sa"><sup><sup>30.97</sup></sup></small></sup><center class ="cn">phosphorus</center></th>
+   <th class ="non" ><sub><small class ="sm">16</small></sub>S<sup><small class ="sa"><sup><sup>32.06</sup></sup></small></sup><center class ="cn">sulfur</center></th>
+   <th class ="hal" ><sub><small class ="sm">17</small></sub>Cl<sup><small class ="sa"><sup><sup>35.45</sup></sup></small></sup><center class ="cn">chlorine</center></th>
+   <th class ="nob" ><sub><small class ="sm">18</small></sub>Ar<sup><small class ="sa"><sup><sup>39.95</sup></sup></small></sup><center class ="cn">argon</center></th>
+      <th class="tr"></th>
+      
+      
+      
+      
+    </tr>
+    
+    <tr>
+      <th class="tr"><div class="per">4</div></th>
+         <th class ="lit" ><sub><small class ="sm">19</small></sub>K<sup><small class ="sa"><sup><sup>39.098</sup></sup></small></sup><center class ="cn">potassium</center></th>
+   <th class ="ber" ><sub><small class ="sm">20</small></sub>Ca<sup><small class ="sa"><sup><sup>40.08</sup></sup></small></sup><center class ="cn">calcium</center></th>
+   <th class ="meta" ><sub><small class ="sm">21</small></sub>Sc<sup><small class ="sa"><sup><sup>44.96</sup></sup></small></sup><center class ="cn">scandium</center></th>
+   <th class ="meta" ><sub><small class ="sm">22</small></sub>Ti<sup><small class ="sa"><sup><sup>47.90</sup></sup></small></sup><center class ="cn">titanium</center></th>
+   <th class ="meta" ><sub><small class ="sm">23</small></sub>V<sup><small class ="sa"><sup><sup>50.94</sup></sup></small></sup><center class ="cn">vanadium</center></th>
+   <th class ="meta" ><sub><small class ="sm">24</small></sub>Cr<sup><small class ="sa"><sup><sup>51.996</sup></sup></small></sup><center class ="cn">chromium</center></th>
+      
+         <th class ="meta" ><sub><small class ="sm">25</small></sub>Mn<sup><small class ="sa"><sup><sup>54.94</sup></sup></small></sup><center class ="cn">manganese</center></th>
+   <th class ="meta" ><sub><small class ="sm">26</small></sub>Fe<sup><small class ="sa"><sup><sup>55.85</sup></sup></small></sup><center class ="cn">iron</center></th>
+   <th class ="meta" ><sub><small class ="sm">27</small></sub>Co<sup><small class ="sa"><sup><sup>58.93</sup></sup></small></sup><center class ="cn">cobalt</center></th>
+   <th class ="meta" ><sub><small class ="sm">28</small></sub>Ni<sup><small class ="sa"><sup><sup>58.70</sup></sup></small></sup><center class ="cn">nickel</center></th>
+   <th class ="meta" ><sub><small class ="sm">29</small></sub>Cu<sup><small class ="sa"><sup><sup>63.55</sup></sup></small></sup><center class ="cn">copper</center></th>
+   <th class ="meta" ><sub><small class ="sm">30</small></sub>Zn<sup><small class ="sa"><sup><sup>65.37</sup></sup></small></sup><center class ="cn">zinc</center></th>
+      
+         <th class ="oth" ><sub><small class ="sm">31</small></sub>Ga<sup><small class ="sa"><sup><sup>69.72</sup></sup></small></sup><center class ="cn">gallium</center></th>
+   <th class ="mtd" ><sub><small class ="sm">32</small></sub>Ge<sup><small class ="sa"><sup><sup>72.59</sup></sup></small></sup><center class ="cn">germanium</center></th>
+   <th class ="mtd" ><sub><small class ="sm">33</small></sub>As<sup><small class ="sa"><sup><sup>74.92</sup></sup></small></sup><center class ="cn">arsenic</center></th>
+   <th class ="non" ><sub><small class ="sm">34</small></sub>Se<sup><small class ="sa"><sup><sup>78.96</sup></sup></small></sup><center class ="cn">selenium</center></th>
+   <th class ="hal" ><sub><small class ="sm">35</small></sub>Br<sup><small class ="sa"><sup><sup>79.90</sup></sup></small></sup><center class ="cn">bromine</center></th>
+   <th class ="nob" ><sub><small class ="sm">36</small></sub>Kr<sup><small class ="sa"><sup><sup>83.80</sup></sup></small></sup><center class ="cn">krypton</center></th>
+      <th class="tr"></th>
+      
+      
+    </tr>
+    
+    <tr>
+      <th class="tr"><div class="per">5</div></th>
+               <th class ="lit" ><sub><small class ="sm">37</small></sub>Rb<sup><small class ="sa"><sup><sup>85.458</sup></sup></small></sup><center class ="cn">rubidium</center></th>
+   <th class ="ber" ><sub><small class ="sm">38</small></sub>Sr<sup><small class ="sa"><sup><sup>87.62</sup></sup></small></sup><center class ="cn">strontium</center></th>
+   <th class ="meta" ><sub><small class ="sm">39</small></sub>Y<sup><small class ="sa"><sup><sup>88.91</sup></sup></small></sup><center class ="cn">yttrium</center></th>
+   <th class ="meta" ><sub><small class ="sm">40</small></sub>Zr<sup><small class ="sa"><sup><sup>91.22</sup></sup></small></sup><center class ="cn">zirconium</center></th>
+   <th class ="meta" ><sub><small class ="sm">41</small></sub>Nb<sup><small class ="sa"><sup><sup>92.91</sup></sup></small></sup><center class ="cn">niobium</center></th>
+   <th class ="meta" ><sub><small class ="sm">42</small></sub>Mo<sup><small class ="sa"><sup><sup>95.94</sup></sup></small></sup><center class ="cn">molybdenum</center></th>
+      
+         <th class ="meta" ><sub><small class ="sm">43</small></sub>Tc<sup><small class ="sa"><sup><sup>(98)</sup></sup></small></sup><center class ="cn">technetium</center></th>
+   <th class ="meta" ><sub><small class ="sm">44</small></sub>Ru<sup><small class ="sa"><sup><sup>(101.07)</sup></sup></small></sup><center class ="cn">ruthenium</center></th>
+   <th class ="meta" ><sub><small class ="sm">45</small></sub>Rh<sup><small class ="sa"><sup><sup>102.91</sup></sup></small></sup><center class ="cn">rhodium</center></th>
+   <th class ="meta" ><sub><small class ="sm">46</small></sub>Pd<sup><small class ="sa"><sup><sup>106.40</sup></sup></small></sup><center class ="cn">palladium</center></th>
+   <th class ="meta" ><sub><small class ="sm">47</small></sub>Ag<sup><small class ="sa"><sup><sup>107.87</sup></sup></small></sup><center class ="cn">silver</center></th>
+   <th class ="meta" ><sub><small class ="sm">48</small></sub>Cd<sup><small class ="sa"><sup><sup>112.47</sup></sup></small></sup><center class ="cn">cadmium</center></th>
+      
+         <th class ="oth" ><sub><small class ="sm">49</small></sub>In<sup><small class ="sa"><sup><sup>114.82</sup></sup></small></sup><center class ="cn">indium</center></th>
+   <th class ="oth" ><sub><small class ="sm">50</small></sub>Sn<sup><small class ="sa"><sup><sup>118.69</sup></sup></small></sup><center class ="cn">tin</center></th>
+   <th class ="mtd" ><sub><small class ="sm">51</small></sub>Sb<sup><small class ="sa"><sup><sup>121.75</sup></sup></small></sup><center class ="cn">antimony</center></th>
+   <th class ="mtd" ><sub><small class ="sm">52</small></sub>Te<sup><small class ="sa"><sup><sup>127.60</sup></sup></small></sup><center class ="cn">tellurium</center></th>
+   <th class ="hal" ><sub><small class ="sm">53</small></sub>I<sup><small class ="sa"><sup><sup>126.90</sup></sup></small></sup><center class ="cn">iodine</center></th>
+   <th class ="nob" ><sub><small class ="sm">54</small></sub>Xe<sup><small class ="sa"><sup><sup>131.30</sup></sup></small></sup><center class ="cn">xenon</center></th>
+      <th class="tr"></th>
+     
+      
+      
+      
+    </tr>
+    
+    <tr>
+      <th class="tr"><div class="per">6</div></th>
+               <th class ="lit" ><sub><small class ="sm">55</small></sub>Cs<sup><small class ="sa"><sup><sup>132.91</sup></sup></small></sup><center class ="cn">caesium</center></th>
+   <th class ="ber" ><sub><small class ="sm">56</small></sub>Ba<sup><small class ="sa"><sup><sup>137.33</sup></sup></small></sup><center class ="cn">barium</center></th>
+   <th class ="lat" ><sub><small class ="sm">57</small></sub>La<sup><small class ="sa"><sup><sup>138.90</sup></sup></small></sup><center class ="cn">lanthanum</center></th>
+   <th class ="meta" ><sub><small class ="sm">72</small></sub>Hf<sup><small class ="sa"><sup><sup>178.49</sup></sup></small></sup><center class ="cn">hafnium</center></th>
+   <th class ="meta" ><sub><small class ="sm">73</small></sub>Ta<sup><small class ="sa"><sup><sup>180.95</sup></sup></small></sup><center class ="cn">tantalum</center></th>
+   <th class ="meta" ><sub><small class ="sm">74</small></sub>W<sup><small class ="sa"><sup><sup>183.85</sup></sup></small></sup><center class ="cn">tungsten</center></th>
+      
+         <th class ="meta" ><sub><small class ="sm">75</small></sub>Re<sup><small class ="sa"><sup><sup>186.21</sup></sup></small></sup><center class ="cn">rhenium</center></th>
+   <th class ="meta" ><sub><small class ="sm">76</small></sub>Os<sup><small class ="sa"><sup><sup>190.20</sup></sup></small></sup><center class ="cn">osmium</center></th>
+   <th class ="meta" ><sub><small class ="sm">77</small></sub>Ir<sup><small class ="sa"><sup><sup>192.22</sup></sup></small></sup><center class ="cn">iridium</center></th>
+   <th class ="meta" ><sub><small class ="sm">78</small></sub>Pt<sup><small class ="sa"><sup><sup>195.09</sup></sup></small></sup><center class ="cn">platinum</center></th>
+   <th class ="meta" ><sub><small class ="sm">79</small></sub>Au<sup><small class ="sa"><sup><sup>196.97</sup></sup></small></sup><center class ="cn">gold</center></th>
+   <th class ="meta" ><sub><small class ="sm">80</small></sub>Hg<sup><small class ="sa"><sup><sup>200.59</sup></sup></small></sup><center class ="cn">mercury</center></th>
+      
+         <th class ="oth" ><sub><small class ="sm">81</small></sub>Tl<sup><small class ="sa"><sup><sup>204.37</sup></sup></small></sup><center class ="cn">thallium</center></th>
+   <th class ="oth" ><sub><small class ="sm">82</small></sub>Pb<sup><small class ="sa"><sup><sup>207.19</sup></sup></small></sup><center class ="cn">lead</center></th>
+   <th class ="oth" ><sub><small class ="sm">83</small></sub>Bi<sup><small class ="sa"><sup><sup>208.98</sup></sup></small></sup><center class ="cn">bismuth</center></th>
+   <th class ="mtd" ><sub><small class ="sm">84</small></sub>Po<sup><small class ="sa"><sup><sup>(209)</sup></sup></small></sup><center class ="cn">polonium</center></th>
+   <th class ="hal" ><sub><small class ="sm">85</small></sub>At<sup><small class ="sa"><sup><sup>(210)</sup></sup></small></sup><center class ="cn">astatine</center></th>
+   <th class ="nob" ><sub><small class ="sm">86</small></sub>Rn<sup><small class ="sa"><sup><sup>(222)</sup></sup></small></sup><center class ="cn">radon</center></th>
+      <th class="tr"></th>
+      
+    </tr>
+    
+    <tr>
+      <th class="tr"><div class="per">7</div></th>
+               <th class ="lit" ><sub><small class ="sm">87</small></sub>Fr<sup><small class ="sa"><sup><sup>(223)</sup></sup></small></sup><center class ="cn">francium</center></th>
+   <th class ="ber" ><sub><small class ="sm">88</small></sub>Ra<sup><small class ="sa"><sup><sup>(226)</sup></sup></small></sup><center class ="cn">radium</center></th>
+   <th class ="act" ><sub><small class ="sm">89</small></sub>Ac<sup><small class ="sa"><sup><sup>(227)</sup></sup></small></sup><center class ="cn">actinium</center></th>
+   <th class ="meta" ><sub><small class ="sm">104</small></sub>Rf<sup><small class ="sa"><sup><sup>(265)</sup></sup></small></sup><center class ="cn">rutherfordium</center></th>
+   <th class ="meta" ><sub><small class ="sm">105</small></sub>Db<sup><small class ="sa"><sup><sup>(268)</sup></sup></small></sup><center class ="cn">dubnium</center></th>
+   <th class ="meta" ><sub><small class ="sm">106</small></sub>Sg<sup><small class ="sa"><sup><sup>(271)</sup></sup></small></sup><center class ="cn">seaborgium</center></th>
+      
+         <th class ="meta" ><sub><small class ="sm">107</small></sub>Bh<sup><small class ="sa"><sup><sup>(270)</sup></sup></small></sup><center class ="cn">bohrium</center></th>
+   <th class ="meta" ><sub><small class ="sm">108</small></sub>Hs<sup><small class ="sa"><sup><sup>(277)</sup></sup></small></sup><center class ="cn">hassium</center></th>
+   <th class ="meta" ><sub><small class ="sm">109</small></sub>Mt<sup><small class ="sa"><sup><sup>(276)</sup></sup></small></sup><center class ="cn">meitnerium</center></th>
+   <th class ="meta" ><sub><small class ="sm">110</small></sub>Ds<sup><small class ="sa"><sup><sup>(281)</sup></sup></small></sup><center class ="cn">darmstadtium</center></th>
+   <th class ="meta" ><sub><small class ="sm">111</small></sub>Rg<sup><small class ="sa"><sup><sup>(280)</sup></sup></small></sup><center class ="cn">roentgenium</center></th>
+   <th class ="meta" ><sub><small class ="sm">112</small></sub>Cn<sup><small class ="sa"><sup><sup>(285)</sup></sup></small></sup><center class ="cn">copernicium</center></th>
+      
+         <th class ="oth" ><sub><small class ="sm">113</small></sub>Nh<sup><small class ="sa"><sup><sup>(284)</sup></sup></small></sup><center class ="cn">nihonium</center></th>
+   <th class ="oth" ><sub><small class ="sm">114</small></sub>Fl<sup><small class ="sa"><sup><sup>[289]</sup></sup></small></sup><center class ="cn">flerovium</center></th>
+   <th class ="oth" ><sub><small class ="sm">115</small></sub>Mc<sup><small class ="sa"><sup><sup>(288)</sup></sup></small></sup><center class ="cn">moscovium</center></th>
+   <th class ="oth" ><sub><small class ="sm">116</small></sub>Lv<sup><small class ="sa"><sup><sup>[293]</sup></sup></small></sup><center class ="cn">livermorium</center></th>
+   <th class ="hal" ><sub><small class ="sm">117</small></sub>Ts<sup><small class ="sa"><sup><sup>(294)</sup></sup></small></sup><center class ="cn">tennessine</center></th>
+   <th class ="nob" ><sub><small class ="sm">118</small></sub>Og<sup><small class ="sa"><sup><sup>(294)</sup></sup></small></sup><center class ="cn">oganesson</center></th>
+      <th class="tr"></th>
+      
+      
+    </tr>
+    
+    <tr>
+      <th class="tr" colspan="20"></th>
+  
+      
+    </tr>
+    
+    <tr>
+      <th class="tr" colspan="3"></th>
+      
+         <th class ="lat" ><sub><small class ="sm">58</small></sub>Ce<sup><small class ="sa"><sup><sup>140.10</sup></sup></small></sup><center class ="cn">cerium</center></th>
+   <th class ="lat" ><sub><small class ="sm">59</small></sub>Pr<sup><small class ="sa"><sup><sup>140.90</sup></sup></small></sup><center class ="cn">praseodymium</center></th>
+      
+         <th class ="lat" ><sub><small class ="sm">60</small></sub>Nd<sup><small class ="sa"><sup><sup>144.20</sup></sup></small></sup><center class ="cn">neodymium</center></th>
+   <th class ="lat" ><sub><small class ="sm">61</small></sub>Pm<sup><small class ="sa"><sup><sup>(145)</sup></sup></small></sup><center class ="cn">promethium</center></th>
+   <th class ="lat" ><sub><small class ="sm">62</small></sub>Sm<sup><small class ="sa"><sup><sup>150.40</sup></sup></small></sup><center class ="cn">samarium</center></th>
+   <th class ="lat" ><sub><small class ="sm">63</small></sub>Eu<sup><small class ="sa"><sup><sup>152.00</sup></sup></small></sup><center class ="cn">europium</center></th>
+   <th class ="lat" ><sub><small class ="sm">64</small></sub>Gd<sup><small class ="sa"><sup><sup>157.20</sup></sup></small></sup><center class ="cn">gadolinium</center></th>
+   <th class ="lat" ><sub><small class ="sm">65</small></sub>Tb<sup><small class ="sa"><sup><sup>158.90</sup></sup></small></sup><center class ="cn">terbium</center></th>
+      
+         <th class ="lat" ><sub><small class ="sm">66</small></sub>Dy<sup><small class ="sa"><sup><sup>162.50</sup></sup></small></sup><center class ="cn">dysprosium</center></th>
+   <th class ="lat" ><sub><small class ="sm">67</small></sub>HO<sup><small class ="sa"><sup><sup>164.90</sup></sup></small></sup><center class ="cn">holmium</center></th>
+   <th class ="lat" ><sub><small class ="sm">68</small></sub>Er<sup><small class ="sa"><sup><sup>167.30</sup></sup></small></sup><center class ="cn">erbium</center></th>
+   <th class ="lat" ><sub><small class ="sm">69</small></sub>Tm<sup><small class ="sa"><sup><sup>168.90</sup></sup></small></sup><center class ="cn">thulium</center></th>
+   <th class ="lat" ><sub><small class ="sm">70</small></sub>Yb<sup><small class ="sa"><sup><sup>173.00</sup></sup></small></sup><center class ="cn">ytterbium</center></th>
+   <th class ="lat" ><sub><small class ="sm">71</small></sub>Lu<sup><small class ="sa"><sup><sup>175.00</sup></sup></small></sup><center class ="cn">lutetium</center></th>
+   
+      <th class="th" colspan="3"></th>
+      
+      
+      </tr>
+     <tr>
+       <th class="tr" colspan="3"></th>
+      
+       
+         <th class ="act" ><sub><small class ="sm">90</small></sub>Th<sup><small class ="sa"><sup><sup>232.00</sup></sup></small></sup><center class ="cn">thorium</center></th>
+   <th class ="act" ><sub><small class ="sm">91</small></sub>Pa<sup><small class ="sa"><sup><sup>231.00</sup></sup></small></sup><center class ="cn">protactinium</center></th>
+      
+         <th class ="act" ><sub><small class ="sm">92</small></sub>U<sup><small class ="sa"><sup><sup>238.00</sup></sup></small></sup><center class ="cn">uranium</center></th>
+   <th class ="act" ><sub><small class ="sm">93</small></sub>Np<sup><small class ="sa"><sup><sup>(237)</sup></sup></small></sup><center class ="cn">neptunium</center></th>
+   <th class ="act" ><sub><small class ="sm">94</small></sub>Pu<sup><small class ="sa"><sup><sup>(244)</sup></sup></small></sup><center class ="cn">plutonium</center></th>
+   <th class ="act" ><sub><small class ="sm">95</small></sub>Am<sup><small class ="sa"><sup><sup>(243)</sup></sup></small></sup><center class ="cn">americium</center></th>
+   <th class ="act" ><sub><small class ="sm">96</small></sub>CM<sup><small class ="sa"><sup><sup>(247)</sup></sup></small></sup><center class ="cn">curium</center></th>
+   <th class ="act" ><sub><small class ="sm">97</small></sub>Bk<sup><small class ="sa"><sup><sup>(247)</sup></sup></small></sup><center class ="cn">berkelium</center></th>
+      
+         <th class ="act" ><sub><small class ="sm">98</small></sub>Cf<sup><small class ="sa"><sup><sup>(251)</sup></sup></small></sup><center class ="cn">californium</center></th>
+   <th class ="act" ><sub><small class ="sm">99</small></sub>Es<sup><small class ="sa"><sup><sup>(252)</sup></sup></small></sup><center class ="cn">einesteinium</center></th>
+   <th class ="act" ><sub><small class ="sm">100</small></sub>Fm<sup><small class ="sa"><sup><sup>(257)</sup></sup></small></sup><center class ="cn">fermium</center></th>
+   <th class ="act" ><sub><small class ="sm">101</small></sub>Md<sup><small class ="sa"><sup><sup>(258)</sup></sup></small></sup><center class ="cn">mendelevium</center></th>
+   <th class ="act" ><sub><small class ="sm">102</small></sub>No<sup><small class ="sa"><sup><sup>(259)</sup></sup></small></sup><center class ="cn">nobelium</center></th>
+   <th class ="act" ><sub><small class ="sm">103</small></sub>Lr<sup><small class ="sa"><sup><sup>(262)</sup></sup></small></sup><center class ="cn">lawrencium</center></th>
+      
+     
+      
+      
+      
+      
+      <th class="th" colspan="3"></th>
+      
+    </tr>
+    
+    <tr>
+      <th class="tr" colspan="21"></th>
+         
+      
+      
+      
+      
+    </tr>
+    
+    
+  </table>
+  
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+  
+</body>
+<script>
+  var divContainer=document.querySelector('#hydrogen');
+   isClicked=true;
+
+function hydrogen(){
+  if(isClicked){
+    divContainer.style.display='block';
+    isClicked=false;
+    
+    
+    
+  }else{
+        divContainer.style.display = 'none';
+    isClicked = true;
+    
+    
+  }
+  
+  
+  
+}
+
+var divContainer=document.querySelector('#helium');
+isClicked=true;
+
+function helium(){
+  if(isClicked){
+    
+    divContainer.style.display='block';
+    isClicked=false;
+
+  }else{
+    divContainer.style.display='none';
+    isClicked=true;
+
+
+  }
+  
+  
+}
+
+
+
+/* ===========================
+   PWA ADDITION (DO NOT TOUCH DESIGN)
+   =========================== */
+
+/* Create Manifest Dynamically */
+const manifestData = {
+  name: "Modern Periodic Table",
+  short_name: "Periodic",
+  start_url: ".",
+  display: "standalone",
+  background_color: "ghostwhite",
+  theme_color: "ghostwhite",
+  orientation: "portrait"
+};
+
+const manifestBlob = new Blob(
+  [JSON.stringify(manifestData)],
+  { type: "application/json" }
+);
+
+const manifestURL = URL.createObjectURL(manifestBlob);
+
+const manifestLink = document.createElement("link");
+manifestLink.rel = "manifest";
+manifestLink.href = manifestURL;
+document.head.appendChild(manifestLink);
+
+/* Service Worker Registration */
+if ("serviceWorker" in navigator) {
+
+  const swCode = `
+    const CACHE_NAME = "mtp-v1";
+
+    self.addEventListener("install", event => {
+      self.skipWaiting();
+    });
+
+    self.addEventListener("fetch", event => {
+      event.respondWith(
+        fetch(event.request).catch(() =>
+          new Response("Offline mode active")
+        )
+      );
+    });
+  `;
+
+  const swBlob = new Blob([swCode], {
+    type: "application/javascript"
+  });
+
+  const swURL = URL.createObjectURL(swBlob);
+
+  navigator.serviceWorker.register(swURL)
+    .then(() => console.log("PWA Ready"))
+    .catch(err => console.log(err));
+}
+
+
+
+/* ===== CREATE APP ICON DYNAMICALLY ===== */
+
+const iconSVG = `
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512">
+  <rect width="100%" height="100%" rx="80" fill="ghostwhite"/>
+  <text x="50%" y="45%" font-size="220" text-anchor="middle" fill="#2c3e50" font-family="Arial" dy=".3em">H</text>
+  <text x="50%" y="75%" font-size="80" text-anchor="middle" fill="#555" font-family="Arial">Periodic</text>
+</svg>
+`;
+
+const iconBlob = new Blob([iconSVG], { type: "image/svg+xml" });
+const iconURL = URL.createObjectURL(iconBlob);
+
+/* Update Manifest With Icon */
+
+const manifestData = {
+  name: "Modern Periodic Table",
+  short_name: "Periodic",
+  start_url: ".",
+  display: "standalone",
+  background_color: "ghostwhite",
+  theme_color: "ghostwhite",
+  orientation: "portrait",
+  icons: [
+    {
+      src: iconURL,
+      sizes: "512x512",
+      type: "image/svg+xml"
+    }
+  ]
+};
+
+const manifestBlob = new Blob(
+  [JSON.stringify(manifestData)],
+  { type: "application/json" }
+);
+
+const manifestURL = URL.createObjectURL(manifestBlob);
+
+const manifestLink = document.createElement("link");
+manifestLink.rel = "manifest";
+manifestLink.href = manifestURL;
+document.head.appendChild(manifestLink);
+
+
+
+
+</script>
+
+</html>
